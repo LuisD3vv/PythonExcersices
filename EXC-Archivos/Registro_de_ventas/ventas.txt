@@ -1,0 +1,8 @@
+articulo,cantidad,precio
+vive cien,2,16.99
+Coca cola,4,24.99
+sabritas miguelito,5,29.99
+pepsi kick,3,19.99
+paleta brocha,10,2.99
+Donitas,12,24.99
+Rockaleta,100,7.0
