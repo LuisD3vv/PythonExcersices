@@ -1,4 +1,4 @@
-numeros = list(map(int,input("Numeros: ").split()))
+numeros = list(map(int, input("Numeros: ").split()))
 
 numeros.sort(reverse=True)
 print(sum(numeros))
@@ -7,20 +7,20 @@ print(sum(numeros))
 # solo pares
 
 
-solo_pares = list(map(int,input("Solo pares: ").split()))
+solo_pares = list(map(int, input("Solo pares: ").split()))
 pares = [x for x in solo_pares if x % 2 == 0]
 print(*pares)
 # con strings
 
 print()#  upper puede aplicarse directamente
-nombres = list(map(x.upper,input("Nombres: ").split()))
+nombres = list(map(x.upper, input("Nombres: ").split()))
 print(nombres)
 
 
 # segundo numero mas pequeno
 
 
-subcampeon = list(map(int,input("Subcampeon: ").split()))
+subcampeon = list(map(int, input("Subcampeon: ").split()))
 
 unicos = set(subcampeon)
 
@@ -32,7 +32,7 @@ print(segundo_menor)
 
 # ordenar coleccion
 
-subcampeon = list(map(int,input("Para ordenar: ").split()))
+subcampeon = list(map(int, input("Para ordenar: ").split()))
 subcampeon.sort(reverse=True)
 print(subcampeon)
 
@@ -51,3 +51,6 @@ for numero in numeros.split():
 
 unicos = set(lista)
 print(unicos)
+
+
+# que se aprendio?, compresion y filtrado de datos
