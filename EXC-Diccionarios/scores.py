@@ -17,6 +17,7 @@ if __name__ == '__main__':
         '''
         scores = list(map(float, line))
         student_marks[name] = scores # una lista de calificaciones
+
     query_name = input()
     scores = student_marks[query_name] # obtienes una lista de calificaciones previamente mapeada
     avg = sum(scores) / len(scores)

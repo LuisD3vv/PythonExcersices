@@ -12,8 +12,8 @@ pares = [x for x in solo_pares if x % 2 == 0]
 print(*pares)
 # con strings
 
-print()#  upper puede aplicarse directamente
-nombres = list(map(x.upper, input("Nombres: ").split()))
+print()#  upper puede aplicarse directamente en este caso
+nombres = list(map(x.upper, input("Nombres: ").split())) 
 print(nombres)
 
 
