@@ -1,0 +1,4 @@
+RegistroID,Empleado,Departamento,Importe,Fecha
+
+('010', 'Elena cruz', 'VENTAS', -200.0, '2026-10-05')
+('013', '', 'VENTAS', 450.0, '2026-10-07')

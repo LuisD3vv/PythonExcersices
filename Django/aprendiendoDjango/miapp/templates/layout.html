@@ -1,0 +1,57 @@
+<!doctype html>
+
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>
+      {% block title %} {% comment %} Titulo de cada pagina {% endcomment %}
+      {%endblock%} | Lissandrop
+    </title>
+
+    <!--Cargar archivos estaticos-->
+    {%load static%}
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="{% static 'css/styles.css' %}"
+    />
+    
+  </head>
+
+  <!--Cabecera de la pagina-->
+  <header>
+    <div id="logotipo">
+      <!--Logo Django-->
+      <img src="{% static 'images/logo.png' %}" />
+      <h1>Sitio web Con Django</h1>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="/inicio">Inicio</a></li>
+      <li><a href="/hola-mundo">Hola mundo</a></li>
+      <li><a href="/pagina-pruebas">Pruebas</a></li>
+      <li><a href="/contacto">Contacto</a></li>
+    </ul>
+  </nav>
+  {% comment %} elemento 3d de la barra {% endcomment %}
+  <div class="barra">
+    <span class="esquina-izquierda"></span>
+    <span class="relleno-barra"></span>
+    <span class="esquina-derecha"></span>
+  </div>
+
+  <body>
+    <div id="content">
+      <div class="box">
+
+        {% block content %} {{ block.super }} {% comment %} Codigo que viene de
+        templates{% endcomment %}
+        <strong>Contenido del bloque original</strong>
+        {% endblock %}
+      </div>
+    </div>
+    <footer>Master en Python &copy;</footer>
+  </body>
+</html>

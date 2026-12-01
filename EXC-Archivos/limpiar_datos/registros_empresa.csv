@@ -1,0 +1,31 @@
+﻿RegistroID,Empleado,Departamento,Importe,Fecha
+001, Ana López ,Ventas, 1250.50 ,2026-10-01
+002,Luis Pérez, soporte ,890,2026-10-01
+003,MARÍA GÓMEZ,Ventas,1500.00,2026-10-02
+004, ana lópez,VENTAS,1250.50,2026-10-02
+005,Carlos Ruiz ,Inventario, 760.00,2026-10-03
+006,Sofía Torres,Soporte,980,2026-10-03
+007,Luis Pérez ,Soporte,890.00,2026-10-04
+008,Diego Hernández,inventario,abc,2026-10-04
+009,María Gómez , Ventas,1500,2026-10-05
+010,Elena Cruz,Ventas,-200,2026-10-05
+011,Pedro Sánchez,Soporte,,2026-10-06
+012,Carlos Ruiz,Inventario,760.00,2026-10-06
+013,   ,Ventas,450,2026-10-07
+014,Valeria Díaz,Marketing,1320,2026-10-07
+015,Diego Hernández,Inventario,1020.00,2026-10-08
+016,Elena Cruz ,Ventas,200,2026-10-08
+017,Jorge Medina,Marketing,1150,2026-10-09
+018,Valeria Díaz,marketing,1320.00,2026-10-09
+019,Pedro Sánchez,Soporte,700,2026-10-10
+020,Ana López,Ventas,1250.50,2026-10-10
+021,Natalia Flores,Ventas, 990 ,2026-10-11
+022,Jorge Medina,Marketing,1150,2026-10-11
+023,Raúl Castillo,Inventario,680,2026-10-12
+024,Natalia Flores ,VENTAS,990.00,2026-10-12
+025,Óscar Vega,Soporte,810,2026-10-13
+026,Raúl Castillo,inventario,680.00,2026-10-13
+027,Fernanda Soto,Marketing,1040,2026-10-14
+028,Óscar Vega ,Soporte,810,2026-10-14
+029,Fernanda Soto,Marketing,1040,2026-10-15
+030,Iván Morales,Ventas,1450,2026-10-15

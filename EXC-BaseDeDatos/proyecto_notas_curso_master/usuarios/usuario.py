@@ -2,6 +2,7 @@ from datetime import datetime
 import hashlib
 import  usuarios.conexion  as conexion
 
+# conexion traida del modulo conexion, con mysql.connector
 connect = conexion.conectar()
 database = connect[0]
 cursor = connect[1]

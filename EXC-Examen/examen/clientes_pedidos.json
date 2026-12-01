@@ -1,0 +1,276 @@
+[
+  {
+    "id": 7,
+    "cliente": {
+      "nombre": "Ana",
+      "ciudad": "Culiacán"
+    },
+    "pedidos": [
+      {
+        "folio": 101,
+        "total": 250.5
+      },
+      {
+        "folio": 102,
+        "total": 120
+      },
+      {
+        "folio": 103,
+        "total": null
+      },
+      {
+        "folio": 104,
+        "total": 89.99
+      },
+      {
+        "folio": 102,
+        "total": 120
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "cliente": {
+      "nombre": "Luis",
+      "ciudad": "Mazatlán"
+    },
+    "pedidos": [
+      {
+        "folio": 201,
+        "total": 98
+      },
+      {
+        "folio": 202,
+        "total": 150.75
+      },
+      {
+        "folio": 203,
+        "total": 302.1
+      },
+      {
+        "folio": 204,
+        "total": null
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "cliente": {
+      "nombre": "Carlos",
+      "ciudad": " CULIACÁN "
+    },
+    "pedidos": [
+      {
+        "folio": 301,
+        "total": "$450.00"
+      },
+      {
+        "folio": 302,
+        "total": 320.5
+      },
+      {
+        "folio": 303,
+        "total": 180
+      },
+      {
+        "folio": 304,
+        "total": null
+      },
+      {
+        "folio": 305,
+        "total": 650
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "cliente": {
+      "nombre": "María",
+      "ciudad": "Los Mochis"
+    },
+    "pedidos": [
+      {
+        "folio": 401,
+        "total": 750
+      },
+      {
+        "folio": 402,
+        "total": 230
+      },
+      {
+        "folio": 403,
+        "total": "N/A"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "cliente": {
+      "nombre": "Pedro",
+      "ciudad": "mazatlán"
+    },
+    "pedidos": [
+      {
+        "folio": 501,
+        "total": 80
+      },
+      {
+        "folio": 502,
+        "total": "$125.50"
+      },
+      {
+        "folio": 503,
+        "total": 340
+      },
+      {
+        "folio": 504,
+        "total": 560
+      },
+      {
+        "folio": 505,
+        "total": null
+      },
+      {
+        "folio": 503,
+        "total": 340
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "cliente": {
+      "nombre": " Sofía ",
+      "ciudad": "culiacán"
+    },
+    "pedidos": [
+      {
+        "folio": 601,
+        "total": 950
+      },
+      {
+        "folio": 602,
+        "total": 420
+      },
+      {
+        "folio": 603,
+        "total": "$280.00"
+      },
+      {
+        "folio": 604,
+        "total": 1100
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "cliente": {
+      "nombre": "JUAN",
+      "ciudad": " LOS MOCHIS "
+    },
+    "pedidos": [
+      {
+        "folio": 701,
+        "total": 150
+      },
+      {
+        "folio": 702,
+        "total": null
+      },
+      {
+        "folio": 703,
+        "total": 280
+      },
+      {
+        "folio": 704,
+        "total": 490
+      },
+      {
+        "folio": 704,
+        "total": 490
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "cliente": {
+      "nombre": "Laura",
+      "ciudad": "Culiacán"
+    },
+    "pedidos": [
+      {
+        "folio": 801,
+        "total": "$1200.00"
+      },
+      {
+        "folio": 802,
+        "total": 850
+      },
+      {
+        "folio": 803,
+        "total": "N/A"
+      },
+      {
+        "folio": 804,
+        "total": 630
+      },
+      {
+        "folio": 805,
+        "total": 1500
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "cliente": {
+      "nombre": " miguel ",
+      "ciudad": " MAZATLÁN "
+    },
+    "pedidos": [
+      {
+        "folio": 901,
+        "total": 45
+      },
+      {
+        "folio": 902,
+        "total": 75.5
+      },
+      {
+        "folio": 903,
+        "total": null
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "cliente": {
+      "nombre": "Elena",
+      "ciudad": "los mochis"
+    },
+    "pedidos": [
+      {
+        "folio": 1001,
+        "total": 550
+      },
+      {
+        "folio": 1002,
+        "total": "$780.00"
+      },
+      {
+        "folio": 1003,
+        "total": 920
+      },
+      {
+        "folio": 1004,
+        "total": 5000
+      },
+      {
+        "folio": 1005,
+        "total": null
+      },
+      {
+        "folio": 1006,
+        "total": 350
+      }
+    ]
+  }
+]

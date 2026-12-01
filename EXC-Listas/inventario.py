@@ -11,6 +11,7 @@ inventario = [
     ("Mouse", 10)
 ]
 
+# debemos de convertir a diccionario para poder trabajar con el
 conteo = defaultdict(int)
 
 for producto in inventario:

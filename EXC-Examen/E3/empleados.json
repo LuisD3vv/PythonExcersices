@@ -1,0 +1,33 @@
+{
+  
+    "empresa": "TechStore",
+    "empleados": [
+      {
+        "id": 1,
+        "nombre": "Ana",
+        "departamento": {
+          "nombre": "Ventas",
+          "piso": 2
+        },
+        "habilidades": ["Excel", "Python"]
+      },
+      {
+        "id": 2,
+        "nombre": "Carlos",
+        "departamento": {
+          "nombre": "Sistemas",
+          "piso": 3
+        },
+        "habilidades": ["SQL", "Python"]
+      },
+      {
+        "id": 3,
+        "nombre": "Pedro",
+        "departamento": {
+          "nombre": "Ventas",
+          "piso": 2
+        },
+        "habilidades": ["Power BI", "Excel"]
+      }
+    ]
+  }

@@ -1,0 +1,5 @@
+Teclado,350,4
+Mouse,180,10
+Monitor,2200,2
+Cable,80,15
+Mouse,180,3
